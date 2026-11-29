@@ -59,6 +59,9 @@ Todas vienen de Wikimedia Commons y se han reducido de tamaño con ImageMagick.
 
 ## Registro y acceso (tarea 5)
 
+- Repositorio: https://github.com/Cristianhr99/tarea5-malagagram
+- Web publicada: https://cristianhr99.github.io/tarea5-malagagram/
+
 Páginas nuevas:
 
 - `registro.html`: formulario de alta con validación.

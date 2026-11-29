@@ -1,5 +1,8 @@
 # Memoria breve
 
+- Repositorio: https://github.com/Cristianhr99/tarea5-malagagram
+- Web publicada: https://cristianhr99.github.io/tarea5-malagagram/
+
 ## Qué se ha hecho
 
 Se ha partido del proyecto MálagaGram de la tarea anterior (galería de la provincia de Málaga) y se le han añadido dos páginas nuevas: `registro.html` y `login.html`. La galería original se ha dejado casi igual; solo se ha añadido un icono de usuario en la esquina superior derecha para entrar o registrarse.
