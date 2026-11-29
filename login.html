@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex">
+  <title>Iniciar sesión | MálagaGram</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="auth.css">
+</head>
+<body class="pagina-auth">
+  <header class="cabecera">
+    <span class="cabecera__logo" aria-hidden="true">MG</span>
+    <h1>MálagaGram</h1>
+    <p class="cabecera__lema">La provincia de Málaga, de un vistazo</p>
+    <a class="acceso-usuario" href="registro.html" aria-label="Crear cuenta en MálagaGram" title="Crear cuenta">
+      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="8" r="4"></circle><path d="M4 20c0-4 3.6-6.5 8-6.5s8 2.5 8 6.5"></path></svg>
+      <span class="acceso-usuario__texto">Registro</span>
+    </a>
+  </header>
+
+  <nav class="navegacion" aria-label="Menú principal">
+    <ul>
+      <li><a href="index.html">Galería</a></li>
+      <li><a href="registro.html">Registro</a></li>
+      <li><a href="login.html" aria-current="page">Acceso</a></li>
+    </ul>
+  </nav>
+
+  <main class="auth-principal">
+    <section class="auth-tarjeta" aria-labelledby="titulo-login">
+      <h2 class="auth-tarjeta__titulo" id="titulo-login">Iniciar sesión</h2>
+      <p class="auth-tarjeta__intro">Entra con el correo y la contraseña que usaste al registrarte.</p>
+
+      <div class="estado" id="estado" role="status" aria-live="polite"></div>
+
+      <form class="formulario" id="formulario-login" novalidate>
+        <div class="campo">
+          <label for="correo">Correo electrónico</label>
+          <input id="correo" name="correo" type="email" required placeholder="nombre@ejemplo.com" autocomplete="email" aria-describedby="error-correo">
+          <p class="campo__error" id="error-correo" aria-live="polite"></p>
+        </div>
+
+        <div class="campo password">
+          <label for="password">Contraseña</label>
+          <div class="password__control">
+            <input id="password" name="password" type="password" required minlength="8" placeholder="Tu contraseña" autocomplete="current-password" aria-describedby="error-password">
+            <button class="ver-password" type="button" data-ver-password="password" aria-pressed="false">Mostrar</button>
+          </div>
+          <p class="campo__error" id="error-password" aria-live="polite"></p>
+        </div>
+
+        <button class="boton-principal" type="submit" id="boton-login">Entrar</button>
+      </form>
+
+      <p class="enlace-pie">¿Todavía no tienes cuenta? <a href="registro.html">Regístrate</a></p>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <p>MálagaGram · Acceso de usuarios · Práctica de HTML5, CSS3 y JavaScript</p>
+    <p><a href="index.html">Volver a la galería</a></p>
+  </footer>
+
+  <script defer src="https://www.gstatic.com/firebasejs/10.12.2/firebase-compat.js"></script>
+  <script defer src="js/firebase-config.js"></script>
+  <script defer src="js/auth.js"></script>
+</body>
+</html>

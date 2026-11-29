@@ -1,0 +1,25 @@
+rules_version = '2';
+
+service cloud.firestore {
+  match /databases/{database}/documents {
+    match /usuarios/{uid} {
+      allow read: if request.auth != null && request.auth.uid == uid;
+      allow update: if request.auth != null
+                    && request.auth.uid == uid
+                    && request.resource.data.correo == resource.data.correo;
+      allow create: if request.auth != null
+                    && request.auth.uid == uid
+                    && request.resource.data.correo == request.auth.token.email;
+      allow delete: if false;
+
+      match /accesos/{accesoId} {
+        allow read: if request.auth != null && request.auth.uid == uid;
+        allow create: if request.auth != null
+                      && request.auth.uid == uid
+                      && request.resource.data.correo == request.auth.token.email
+                      && request.resource.data.keys().hasOnly(['fecha', 'correo']);
+        allow update, delete: if false;
+      }
+    }
+  }
+}

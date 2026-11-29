@@ -1,0 +1,258 @@
+/* Estilos compartidos por registro.html y login.html */
+
+body.pagina-auth {
+  display: block;
+  min-height: 100vh;
+}
+
+.navegacion a[aria-current="page"] {
+  background: rgba(255, 255, 255, 0.2);
+}
+
+.auth-principal {
+  max-width: 620px;
+  margin: 2rem auto;
+  padding: 0 1rem 3rem;
+}
+
+.auth-tarjeta {
+  padding: 1.4rem;
+  background: #fff;
+  border: 1px solid #e4dbcd;
+  border-radius: 16px;
+  box-shadow: 6px 6px 18px rgba(13, 59, 94, 0.12);
+}
+
+.auth-tarjeta__titulo {
+  margin-bottom: 0.3rem;
+  color: #0d3b5e;
+  font-size: 1.45rem;
+  text-align: center;
+}
+
+.auth-tarjeta__intro {
+  margin-bottom: 1.35rem;
+  color: #52636e;
+  font-size: 0.94rem;
+  text-align: center;
+}
+
+.formulario {
+  display: grid;
+  gap: 1rem;
+}
+
+.fila {
+  display: grid;
+  gap: 1rem;
+}
+
+.campo label {
+  display: block;
+  margin-bottom: 0.35rem;
+  color: #23333e;
+  font-size: 0.92rem;
+  font-weight: 600;
+}
+
+.campo input {
+  width: 100%;
+  padding: 0.7rem 0.85rem;
+  border: 1px solid #cfd9df;
+  border-radius: 10px;
+  background: #fbfdfd;
+  color: #23333e;
+  font: inherit;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+}
+
+.campo input::placeholder {
+  color: #8b9aa2;
+}
+
+.campo input:hover {
+  border-color: #8fc1d6;
+}
+
+.campo input:focus {
+  outline: none;
+  border-color: #115372;
+  box-shadow: 0 0 0 3px rgba(143, 193, 214, 0.35);
+  background: #fff;
+}
+
+.campo--error input {
+  border-color: #d96c4f;
+  background: #fff7f4;
+}
+
+.campo__error {
+  min-height: 1.1rem;
+  margin-top: 0.3rem;
+  color: #a94330;
+  font-size: 0.84rem;
+}
+
+.campo__ayuda {
+  margin-top: 0.3rem;
+  color: #60707b;
+  font-size: 0.84rem;
+}
+
+.password__control {
+  position: relative;
+}
+
+.password__control input {
+  padding-right: 5.6rem;
+}
+
+.ver-password {
+  position: absolute;
+  top: 50%;
+  right: 0.4rem;
+  transform: translateY(-50%);
+  padding: 0.35rem 0.6rem;
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  color: #0d3b5e;
+  font: inherit;
+  font-size: 0.84rem;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.ver-password:hover,
+.ver-password:focus-visible {
+  background: #e9f2f5;
+}
+
+.legal {
+  display: flex;
+  align-items: flex-start;
+  gap: 0.6rem;
+  color: #52636e;
+  font-size: 0.86rem;
+  line-height: 1.45;
+}
+
+.legal input {
+  flex: 0 0 auto;
+  width: 1.1rem;
+  height: 1.1rem;
+  margin-top: 0.15rem;
+  accent-color: #0d3b5e;
+}
+
+.legal label {
+  cursor: pointer;
+}
+
+.legal a {
+  color: #0d3b5e;
+  font-weight: 600;
+}
+
+.legal-info {
+  margin-top: 0.55rem;
+  padding: 0.6rem 0.75rem;
+  border: 1px solid #e4dbcd;
+  border-radius: 10px;
+  background: #fbfaf7;
+  color: #52636e;
+  font-size: 0.82rem;
+}
+
+.legal-info summary {
+  color: #0d3b5e;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.legal-info p {
+  margin-top: 0.45rem;
+}
+
+.boton-principal {
+  width: 100%;
+  padding: 0.8rem 1rem;
+  border: 1px solid #0d3b5e;
+  border-radius: 999px;
+  background: #0d3b5e;
+  color: #fff;
+  font: inherit;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.25s ease, transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.boton-principal:hover:not(:disabled),
+.boton-principal:focus-visible:not(:disabled) {
+  background: #115372;
+  border-color: #115372;
+  transform: translateY(-1px);
+  box-shadow: 4px 4px 12px rgba(13, 59, 94, 0.18);
+}
+
+.boton-principal:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+.enlace-pie {
+  margin-top: 1.1rem;
+  color: #52636e;
+  font-size: 0.9rem;
+  text-align: center;
+}
+
+.enlace-pie a {
+  color: #d96c4f;
+  font-weight: 600;
+}
+
+.estado {
+  display: none;
+  margin-bottom: 1rem;
+  padding: 0.7rem 0.9rem;
+  border-radius: 10px;
+  font-size: 0.9rem;
+}
+
+.estado:not(:empty) {
+  display: block;
+}
+
+.estado--error {
+  border: 1px solid #f0c4b8;
+  background: #fff1ec;
+  color: #9c3f2b;
+}
+
+.estado--exito {
+  border: 1px solid #bfe0cb;
+  background: #eaf5ee;
+  color: #236a45;
+}
+
+@media (width >= 600px) {
+  .fila--dos {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .auth-tarjeta {
+    padding: 2rem;
+  }
+
+  .auth-tarjeta__titulo {
+    font-size: 1.7rem;
+  }
+}
+
+@media (width > 800px) {
+  .auth-principal {
+    max-width: 720px;
+    margin-top: 2.5rem;
+  }
+}

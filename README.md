@@ -56,3 +56,36 @@ Todas vienen de Wikimedia Commons y se han reducido de tamaño con ImageMagick.
 - Frigiliana: Jorge Saturno, CC BY 4.0.
 - Caminito del Rey: Diego Delso, CC BY-SA 4.0.
 - Playa de la Carihuela (Torremolinos): Biblioteca de la Facultad de Empresa y Gestión Pública de la Universidad de Zaragoza, CC BY-SA 2.0.
+
+## Registro y acceso (tarea 5)
+
+Páginas nuevas:
+
+- `registro.html`: formulario de alta con validación.
+- `login.html`: formulario de acceso.
+- `auth.css`: estilos compartidos por ambos formularios.
+- `js/auth.js`: validaciones y llamadas a Firebase.
+- `js/firebase-config.js`: claves del proyecto Firebase.
+- `design.md`: sistema de diseño usado por las tres páginas.
+- `firestore.rules` y `firebase.json`: reglas y configuración de despliegue.
+
+### Puesta en marcha
+
+1. Crear un proyecto en [Firebase](https://console.firebase.google.com/) y activar **Authentication → Sign-in method → Correo electrónico/contraseña**.
+2. Crear una base de datos **Cloud Firestore**.
+3. Copiar los datos de *Configuración del proyecto* en `js/firebase-config.js` (hay que quitar los valores que empiezan por `TU_`).
+4. En *Authentication → Settings → Authorized domains*, añadir `localhost` y, si se publica, el dominio de GitHub Pages.
+5. Publicar las reglas de `firestore.rules` en la pestaña *Firestore Database → Rules*.
+6. Abrir el proyecto con Live Server o con `python -m http.server 8000`. Con `file://` el SDK de Firebase puede dar problemas.
+
+Después se entra en `http://localhost:8000/registro.html`.
+
+### Despliegue
+
+Con Firebase CLI instalada, se puede ejecutar:
+
+```
+firebase deploy
+```
+
+Se suben la galería y los dos formularios a Firebase Hosting. Las reglas de Firestore se suben con el mismo comando.

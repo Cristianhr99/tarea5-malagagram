@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="robots" content="noindex">
+  <title>Crear cuenta | MálagaGram</title>
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="auth.css">
+</head>
+<body class="pagina-auth">
+  <header class="cabecera">
+    <span class="cabecera__logo" aria-hidden="true">MG</span>
+    <h1>MálagaGram</h1>
+    <p class="cabecera__lema">La provincia de Málaga, de un vistazo</p>
+    <a class="acceso-usuario" href="login.html" aria-label="Ya tengo cuenta, ir a acceso" title="Ya tengo cuenta">
+      <svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="8" r="4"></circle><path d="M4 20c0-4 3.6-6.5 8-6.5s8 2.5 8 6.5"></path></svg>
+      <span class="acceso-usuario__texto">Entrar</span>
+    </a>
+  </header>
+
+  <nav class="navegacion" aria-label="Menú principal">
+    <ul>
+      <li><a href="index.html">Galería</a></li>
+      <li><a href="registro.html" aria-current="page">Registro</a></li>
+      <li><a href="login.html">Acceso</a></li>
+    </ul>
+  </nav>
+
+  <main class="auth-principal">
+    <section class="auth-tarjeta" aria-labelledby="titulo-registro">
+      <h2 class="auth-tarjeta__titulo" id="titulo-registro">Crear cuenta</h2>
+      <p class="auth-tarjeta__intro">Guarda tus pueblos favoritos y vuelve a encontrarlos cuando quieras.</p>
+
+      <div class="estado" id="estado" role="status" aria-live="polite"></div>
+
+      <form class="formulario" id="formulario-registro" novalidate>
+        <div class="fila fila--dos">
+          <div class="campo">
+            <label for="nombre">Nombre</label>
+            <input id="nombre" name="nombre" type="text" required maxlength="40" placeholder="Tu nombre" autocomplete="given-name" aria-describedby="error-nombre">
+            <p class="campo__error" id="error-nombre" aria-live="polite"></p>
+          </div>
+
+          <div class="campo">
+            <label for="apellidos">Apellidos</label>
+            <input id="apellidos" name="apellidos" type="text" required maxlength="80" placeholder="Tus apellidos" autocomplete="family-name" aria-describedby="error-apellidos">
+            <p class="campo__error" id="error-apellidos" aria-live="polite"></p>
+          </div>
+        </div>
+
+        <div class="campo">
+          <label for="correo">Correo electrónico</label>
+          <input id="correo" name="correo" type="email" required placeholder="nombre@ejemplo.com" autocomplete="email" aria-describedby="ayuda-correo error-correo">
+          <p class="campo__ayuda" id="ayuda-correo">Será tu usuario para entrar.</p>
+          <p class="campo__error" id="error-correo" aria-live="polite"></p>
+        </div>
+
+        <div class="fila fila--dos">
+          <div class="campo password">
+            <label for="password">Contraseña</label>
+            <div class="password__control">
+              <input id="password" name="password" type="password" required minlength="8" placeholder="Mínimo 8 caracteres" autocomplete="new-password" aria-describedby="error-password">
+              <button class="ver-password" type="button" data-ver-password="password" aria-pressed="false">Mostrar</button>
+            </div>
+            <p class="campo__error" id="error-password" aria-live="polite"></p>
+          </div>
+
+          <div class="campo password">
+            <label for="repetir">Repetir contraseña</label>
+            <div class="password__control">
+              <input id="repetir" name="repetir" type="password" required minlength="8" placeholder="Vuelve a escribirla" autocomplete="new-password" aria-describedby="error-repetir">
+              <button class="ver-password" type="button" data-ver-password="repetir" aria-pressed="false">Mostrar</button>
+            </div>
+            <p class="campo__error" id="error-repetir" aria-live="polite"></p>
+          </div>
+        </div>
+
+        <div class="fila fila--dos">
+          <div class="campo">
+            <label for="nacimiento">Fecha de nacimiento</label>
+            <input id="nacimiento" name="nacimiento" type="date" required aria-describedby="error-nacimiento">
+            <p class="campo__error" id="error-nacimiento" aria-live="polite"></p>
+          </div>
+
+          <div class="campo">
+            <label for="telefono">Teléfono (opcional)</label>
+            <input id="telefono" name="telefono" type="tel" placeholder="600 000 000" autocomplete="tel" aria-describedby="ayuda-telefono error-telefono">
+            <p class="campo__ayuda" id="ayuda-telefono">Solo números, espacios o guiones.</p>
+            <p class="campo__error" id="error-telefono" aria-live="polite"></p>
+          </div>
+        </div>
+
+        <div class="campo">
+          <label for="direccion">Dirección postal</label>
+          <input id="direccion" name="direccion" type="text" required minlength="5" placeholder="Calle, número, código postal y localidad" autocomplete="street-address" aria-describedby="error-direccion">
+          <p class="campo__error" id="error-direccion" aria-live="polite"></p>
+        </div>
+
+        <div class="legal">
+          <input id="legal" name="legal" type="checkbox" required aria-describedby="error-legal">
+          <label for="legal">He leído y acepto el tratamiento de mis datos para crear y mantener mi cuenta.</label>
+        </div>
+        <p class="campo__error" id="error-legal" aria-live="polite"></p>
+
+        <details class="legal-info">
+          <summary>Aviso legal y protección de datos</summary>
+          <p>Responsable: MálagaGram, proyecto docente. Los datos se usan solo para gestionar el registro, la autenticación y el historial de accesos. La base de uso es el consentimiento que das al registrarte. No se guardan contraseñas en nuestra base de datos: Firebase Authentication las gestiona. Los datos se conservan mientras tengas la cuenta y puedes pedir su acceso, rectificación o borrado escribiendo al responsable del proyecto. Normativa: RGPD y LOPDGDD.</p>
+        </details>
+
+        <button class="boton-principal" type="submit" id="boton-registro">Crear cuenta</button>
+      </form>
+
+      <p class="enlace-pie">¿Ya tienes cuenta? <a href="login.html">Inicia sesión</a></p>
+    </section>
+  </main>
+
+  <footer class="pie">
+    <p>MálagaGram · Registro de usuarios · Práctica de HTML5, CSS3 y JavaScript</p>
+    <p><a href="index.html">Volver a la galería</a></p>
+  </footer>
+
+  <script defer src="https://www.gstatic.com/firebasejs/10.12.2/firebase-compat.js"></script>
+  <script defer src="js/firebase-config.js"></script>
+  <script defer src="js/auth.js"></script>
+</body>
+</html>

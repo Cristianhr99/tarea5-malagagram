@@ -32,6 +32,7 @@ img {
 }
 
 .cabecera {
+  position: relative;
   padding: 1.5rem 1rem 1.25rem;
   background: #0d3b5e;
   color: #fff;
@@ -59,6 +60,43 @@ img {
   margin-top: 0.4rem;
   color: #cfe4ef;
   font-size: 0.95rem;
+}
+
+.acceso-usuario {
+  position: absolute;
+  top: 1rem;
+  right: 1rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.35rem 0.75rem;
+  border: 1px solid #8fc1d6;
+  border-radius: 999px;
+  color: #fff;
+  font-size: 0.9rem;
+  text-decoration: none;
+  transition: background 0.25s ease;
+}
+
+.acceso-usuario:hover,
+.acceso-usuario:focus-visible {
+  background: rgba(255, 255, 255, 0.18);
+}
+
+.acceso-usuario svg {
+  width: 1.1rem;
+  height: 1.1rem;
+  fill: none;
+  stroke: currentColor;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke-width: 1.8;
+}
+
+@media (width <= 380px) {
+  .acceso-usuario__texto {
+    display: none;
+  }
 }
 
 .navegacion {
@@ -460,6 +498,7 @@ img {
 
   .cabecera__logo,
   .cabecera__lema,
+  .acceso-usuario,
   .navegacion,
   .lateral,
   .boton-guardar,
