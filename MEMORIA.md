@@ -28,11 +28,9 @@ No se ha contratado ningún plan de pago. La configuración de Firebase también
 
 ## Prompts utilizados (selección)
 
-1. «Lee el enunciado y dime qué archivos necesito. Quiero algo simple y que pueda explicar en clase, sin cosas raras.»
-2. «Mira el repo de MálagaGram y saca de ahí la paleta y la tipografía para escribir design.md.»
-3. «Crea registro.html y login.html con los campos pedidos, validación en JavaScript y botón para ver la contraseña. Usa las clases del CSS que ya existe.»
-4. «Conecta Firebase Auth y Firestore: registro, acceso e historial de accesos. No guardes contraseñas y deja las reglas de seguridad.»
-5. «Revisa el código por si hay fallos tontos y dime qué puedo defender en la entrega.»
+1. «Mira el repo de MálagaGram y saca de ahí la paleta y la tipografía para escribir design.md.»
+2. «Crea registro.html y login.html con los campos pedidos, validación en JavaScript y botón para ver la contraseña. Usa las clases del CSS que ya existe.»
+3. «Conecta Firebase Auth y Firestore: registro, acceso e historial de accesos. No guardes contraseñas y deja las reglas de seguridad.»
 
 ## Cambios principales revisados
 
